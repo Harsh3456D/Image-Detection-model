@@ -19,7 +19,7 @@ This project requires Python and the following libraries:
 - `imageRecognitionModel.ipynb`: The main Jupyter Notebook containing the model loading, preprocessing, and inference logic.
 - `imagenet_classes.txt`: (Required) A text file containing the list of 1000 ImageNet labels, used to map the model's output index to a human-readable name.
 
-## ⚙️ How It Works
+##  How It Works
 1. **Model Loading**: The script initializes a `resnet101` model with pre-trained weights.
 2. **Preprocessing**: Input images are automatically resized to 256x256, center-cropped to 224x224, converted to tensors, and normalized to match ImageNet statistics.
 3. **Inference**: The model processes the image and outputs a probability vector.
