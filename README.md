@@ -2,20 +2,20 @@
 
 This repository contains an image recognition tool built with PyTorch and torchvision. It utilizes a pre-trained **ResNet101** model to classify input images into one of the 1,000 ImageNet object categories.
 
-## 🚀 Features
+##  Features
 - **Deep Learning Architecture**: Uses the powerful ResNet101 neural network.
 - **Pre-trained Weights**: Leverages transfer learning with weights pre-trained on the ImageNet dataset.
 - **Easy Integration**: Designed to run in Google Colab with widget support for easy image uploading.
 - **Real-time Inference**: processing, normalization, and prediction in a streamlined pipeline.
 
-## 🛠️ Dependencies
+##  Dependencies
 This project requires Python and the following libraries:
 - `torch`
 - `torchvision`
 - `Pillow` (PIL)
 - `google.colab` (if running in the Colab environment)
 
-## 📂 Project Structure
+##  Project Structure
 - `imageRecognitionModel.ipynb`: The main Jupyter Notebook containing the model loading, preprocessing, and inference logic.
 - `imagenet_classes.txt`: (Required) A text file containing the list of 1000 ImageNet labels, used to map the model's output index to a human-readable name.
 
@@ -25,7 +25,7 @@ This project requires Python and the following libraries:
 3. **Inference**: The model processes the image and outputs a probability vector.
 4. **Decoding**: The output with the highest probability is matched against `imagenet_classes.txt` to identify the object (e.g., "Border Collie").
 
-## 💻 Usage
+##  Usage
 
 ### Running on Google Colab
 1. Open the `imageRecognitionModel.ipynb` file in Google Colab.
